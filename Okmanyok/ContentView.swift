@@ -14,7 +14,7 @@ struct ContentView: View {
     @State private var images = [""]
     var body: some View {
         VStack {
-
+        //owertzuo
             if let selectedImage = selectedImage {
                 Image(uiImage: selectedImage)
                     .resizable()
