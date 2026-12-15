@@ -11,8 +11,21 @@
     ],
   },
   "files": [
-    { "kind": "folder", "path": "Okmanyok", "target-membership": [ "Okmanyok" ] },
     {
+      "kind": "folder",
+      "path": "Okmanyok",
+      "target-membership": [
+        "Okmanyok",
+      ],
+      "membership-exceptions": [
+        {
+          "target": "Okmanyok",
+          "exclusions": [
+            "Info.plist",
+          ],
+        },
+      ],
+    }, {
       "kind": "group",
       "name": "Products",
       "children": [
@@ -42,6 +55,12 @@
         "ENABLE_PREVIEWS": "YES",
         "ENABLE_USER_SELECTED_FILES": "readonly",
         "GENERATE_INFOPLIST_FILE": "YES",
+        "INFOPLIST_FILE": "Okmanyok/Info.plist",
+        "INFOPLIST_KEY_LSApplicationCategoryType": "",
+        "INFOPLIST_KEY_NSCameraUsageDescription": "Engedelyezd az apphoz",
+        "INFOPLIST_KEY_NSFileProviderDomainUsageDescription": "",
+        "INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription": "Engedelyezd az apphoz",
+        "INFOPLIST_KEY_NSViewGestureRecognizerIsExclusive": "NO",
         "INFOPLIST_KEY_NSViewGestureRecognizerIsExclusive[sdk=macosx*]": "NO",
         "INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]": "YES",
         "INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]": "YES",
